@@ -36,7 +36,6 @@ jobs:
       - name: Trust the workspace for git
         if: ${{ !(startsWith(github.head_ref, 'sync/') && github.event.pull_request.head.repo.full_name == github.repository) }}
         run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
-      # The tip baseline records when the fork adopted the gate; scoring uses the PR merge base.
       - name: Pick the base to diff from
         if: ${{ !(startsWith(github.head_ref, 'sync/') && github.event.pull_request.head.repo.full_name == github.repository) }}
         env:
