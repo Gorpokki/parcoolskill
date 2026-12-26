@@ -38,7 +38,7 @@ jobs:
 
       - name: Boot server
         id: boot
-        uses: Gorpokki/minecraft-mod-actions/server-boot@fca1c54653822990b918578721acade3c732513b # v1.1.0
+        uses: Gorpokki/minecraft-mod-actions/server-boot@9fcb3220d45d8567d17611a3f722035bf84b8096
         with:
           server-dir: server
           start-command: bash ./run.sh nogui
